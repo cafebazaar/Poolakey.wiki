@@ -7,7 +7,7 @@ val purchaseRequest = PurchaseRequest(
 )
 ```
 `productId` -> This is the product id that you have defined inside of the developers panel.  
-`requestCode` -> This is just a random integer but, it's a good practice to make this a constant value.  
+`requestCode` -> This is just a random integer but, it's a good practice to make this a constant property.  
 `payload` -> This can be an empty string or anything else that you wish, but it's a good practice to actually
 pass in some data to help you to verify the purchase.  
 
