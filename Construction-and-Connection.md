@@ -50,4 +50,4 @@ override fun onDestroy() {
 }
 ```
 
-[Next Page]()
+[Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Purchasing-a-Product)
