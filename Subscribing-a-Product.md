@@ -26,4 +26,4 @@ payment.subscribeProduct(activity = this, request = purchaseRequest) {
 ```
 As you can see, inside of the `subscribeProduct` function, you have access to two callbacks which you can use to get notified about the purchase flow.  
 
-[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchasing-a-Product) | [Next Page ->]()
+[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchasing-a-Product) | [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Purchase-Validation)
