@@ -1,4 +1,3 @@
-# First of all
 You need to construct an instance of `Payment` class:
 ```kotlin
 val payment = Payment(context)
