@@ -17,5 +17,37 @@ payment.connect {
 }
 ```
 As you can see, There are three callbacks available for you to get notified whenever the connection state changes.
+It's worth mentioning that the return type of `connect` function is a `Connection` interface which has two functions:
+- `getState` to get the current state of service connection
+- `disconnect` to disconnect from the in-app billing service  
+
+You have to always keep a global reference to this `Connection` interface.
+```kotlin
+private lateinit var paymentConnection: Connection
+
+override fun onCreate(bundle: Bundle) {
+    super.onCreate(bundle)
+    paymentConnection = payment.connect {
+        connectionSucceed {
+            ...
+        }
+        connectionFailed { throwable ->
+            ...
+        }
+        disconnected {
+            ...
+        }
+    }
+}
+```
+
+### Note that
+You have to `disconnect` from the in-app billing service when your view(Activity or Fragment) gets destroyed.
+```kotlin
+override fun onDestroy() {
+    paymentConnection.disconnect()
+    super.onDestroy()
+}
+```
 
 [Next Page]()
