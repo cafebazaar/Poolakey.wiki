@@ -13,4 +13,4 @@ payment.consumeProduct(purchaseToken = "THE ACTUAL PURCHASE TOKEN") {
 ### Note that
 `consumeProduct` runs on a background thread and notifies you about the consumption state in main thread, this means that you don't have to handle threading by your self.
 
-[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchase-Validation) | [Next Page ->]()
+[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchase-Validation) | [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Query-User's-Purchased-Products)
