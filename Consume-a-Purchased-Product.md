@@ -11,6 +11,6 @@ payment.consumeProduct(purchaseToken = "THE ACTUAL PURCHASE TOKEN") {
 ```
 `purchaseToken` -> You get this token in `onActivityResult` function when user purchases a product. Also you can simple query purchased products by that particular user, using `getPurchasedProducts` in `Payment` class, which also gives you `purchaseToken` to consume. You can read more about querying purchased products from [here]().
 ### Note that
-`consumeProduct` runs on a background thread and notifies you about the consumption state in main thread, this means that you don't have to handle threading by your self.
+`consumeProduct` runs on a background thread and notifies you about the consumption state in the main thread, this means that you don't have to handle threading by your self.
 
 [<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchase-Validation) | [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Query-User's-Purchased-Products)
