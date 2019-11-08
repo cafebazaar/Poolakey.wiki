@@ -20,4 +20,4 @@ override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) 
 ### Note that
 Even if the purchase was successful, **you have to double check the purchase** via [Bazaar's REST API](http://developers.cafebazaar.ir/en/docs/developer-api-v2-introduction/developer-api-v2-getting-started/)
 
-[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Subscribing-a-Product) | [Next Page ->]()
+[<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Subscribing-a-Product) | [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Consume-a-Purchased-Product)
