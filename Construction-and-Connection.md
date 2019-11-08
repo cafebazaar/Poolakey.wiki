@@ -49,5 +49,22 @@ override fun onDestroy() {
     super.onDestroy()
 }
 ```
+### Reactive way of this
+```kotlin
+payment.connect()
+    .subscribe({ connection ->
+        when (connect.getState()) {
+            is ConnectionState.Connected -> {
+                ...
+            }
+            is ConnectionState.Disconnected -> {
+                ...
+            }
+        }
+    }, { throwable ->
+        ...
+    })
+```
+`connect` returns an `Observable<Connection>` which you can subscribe to it and get notified about the connection state changes.
 
 [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Purchasing-a-Product)
