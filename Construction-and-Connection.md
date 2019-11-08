@@ -53,7 +53,7 @@ override fun onDestroy() {
 ```kotlin
 payment.connect()
     .subscribe({ connection ->
-        when (connect.getState()) {
+        when (connection.getState()) {
             is ConnectionState.Connected -> {
                 ...
             }
