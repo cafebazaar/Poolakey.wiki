@@ -11,7 +11,8 @@ val purchaseRequest = PurchaseRequest(
 `payload` -> This can be an empty string or anything else that you wish, but it's a good practice to actually
 pass in some data to help you to verify the purchase.  
 
-Okay, so now that you have constructed a `PurchaseRequest`, you can easily call `subscribeProduct` function in `Payment` class:
+Okay, so now that you have constructed a `PurchaseRequest`, you can easily call `subscribeProduct` function in `Payment` class:  
+**`subscribeProduct` supports fragments as well.**  
 ```kotlin
 payment.subscribeProduct(activity = this, request = purchaseRequest) {
     purchaseFlowBegan {
@@ -25,5 +26,16 @@ payment.subscribeProduct(activity = this, request = purchaseRequest) {
 }
 ```
 As you can see, inside of the `subscribeProduct` function, you have access to two callbacks which you can use to get notified about the purchase flow.  
+### Reactive way of this
+```kotlin
+payment.subscribeProduct(activity = this, request = purchaseRequest)
+    .subscribe({
+        // Purchase flow began
+        ...
+    }, { throwable ->
+        // Failed to begin flow
+        ...
+    })
+```
 
 [<- Previous Page](https://github.com/PHELAT/Poolakey/wiki/Purchasing-a-Product) | [Next Page ->](https://github.com/PHELAT/Poolakey/wiki/Purchase-Validation)
