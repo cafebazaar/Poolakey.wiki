@@ -1,7 +1,10 @@
-You need to construct an instance of `Payment` class:
+In order to work with Poolakey, You need to construct an instance of `Payment` class:
 ```kotlin
-val payment = Payment(context)
+val securityCheck = SecurityCheck.Enable(rsaPublicKey = "PUBLIC RSA KEY OF YOUR APP")
+val paymentConfig = PaymentConfiguration(localSecurityCheck = securityCheck)
+val payment = Payment(context = context, config = paymentConfig)
 ```
+You can also disable local security checks, **only if you're using** [Bazaar's REST API](http://developers.cafebazaar.ir/en/docs/developer-api-v2-introduction/developer-api-v2-getting-started/) by passing `SecurityCheck.Disable` object in `PaymentConfiguration` class.  
 And after that, you need to connect to the in-app billing service via `connect` function in `Payment` class:
 ```kotlin
 payment.connect {
